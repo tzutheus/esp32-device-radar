@@ -24,10 +24,16 @@ No internet needed. The ESP32 hosts its own WiFi and web page.
 | Part | Price |
 |---|---|
 | ESP32 dev board (classic ESP32 or ESP32-S3) | ~$3–10 |
-| USB cable | – |
-| Power bank (for using it on the go) | – |
+| USB cable (matching your board: USB-C or Micro-USB) | ~$2 (or use one you have) |
+| **Power for on the go**, pick one: | |
+| ↳ Any USB power bank (easiest, plug and go) | ~$10–20 (or use one you have) |
+| ↳ *Optional DIY:* 18650 Li-ion battery + charger/boost module (e.g. TP4056 + 5 V boost) | ~$5–10 |
 
 > ⚠️ **ESP32-S2 does not work.** It has no Bluetooth.
+
+> 🔋 The scanner uses roughly 100–200 mA. A 10,000 mAh power bank lasts a full day or more. Some power banks switch off at low current. If yours does, try another one or use the DIY battery option.
+>
+> ⚡ **If you build the DIY battery version:** Li-ion cells can be dangerous if short-circuited or damaged. Use a protected cell and a charger module with protection, and don't leave it charging unattended.
 
 ## Setup
 
