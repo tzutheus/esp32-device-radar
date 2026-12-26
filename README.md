@@ -24,6 +24,8 @@ flowchart TD
 
 All of the code, including the web page, is in one file: `esp32-device-radar/esp32-device-radar.ino`.
 
+I used AI to help me write the code. I built and tested the device myself.
+
 ### Features
 
 \- Radar and sonar view with a counter and a beep when the count goes up  
