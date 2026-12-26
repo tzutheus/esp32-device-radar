@@ -1,6 +1,6 @@
 ### ESP32 Device Radar
 
-A small ESP32 that shows how many Bluetooth devices and WiFi networks are around you, live on your phone. The hardware costs about $5.
+A small ESP32 that shows how many Bluetooth devices and WiFi networks are around you, live on your phone. The ESP32 costs about $5.
 
 Phones, earbuds, smartwatches, laptops and trackers constantly broadcast short Bluetooth messages. This project listens to them, sorts them by signal strength and shows how busy a place is.
 
@@ -9,7 +9,7 @@ Phones, earbuds, smartwatches, laptops and trackers constantly broadcast short B
 ### How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Bluetooth devices nearby] -->|advertising messages| C
     B[WiFi networks nearby] -->|network scan| C
     C[ESP32: count and sort by signal strength] -->|JSON at /data| D[Web page on the phone]
